@@ -5,6 +5,7 @@ import PageLayout from "@/layouts/PageLayout";
 import Consent from "@/components/Consent";
 import { Poppins, Montserrat, Whisper } from 'next/font/google'
 import {SENSIBAR_URL} from "@/utils/variables";
+import AdventCalenderAdModal from "@/components/AdventCalendar/AdventCalenderAdModal";
 
 const poppins = Poppins({
     subsets: ['latin'],
@@ -70,6 +71,7 @@ export default function RootLayout({
         <html lang="en">
         <body className={ `${ montserrat.variable } ${ poppins.variable } ${whisper.variable}` }>
         <MainLayout>
+            <AdventCalenderAdModal/>
             <PageLayout>
                 { children }
             </PageLayout>
