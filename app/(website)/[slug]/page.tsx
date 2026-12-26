@@ -1,6 +1,5 @@
 import LoginForm from "@/components/forms/LoginForm";
 import PageRenderComponent from "@/pagesComponents/PageRenderComponent/PageRenderComponent";
-import AdventCalendar from "@/components/AdventCalendar/AdventCalendar";
 import AdventCalendarRecall from "@/components/AdventCalendar/AdventCalenderRecall";
 import React from "react";
 const ActionPage = async ({params}: { params: { slug: string }, searchParams: { slug: string } }) => {
@@ -14,9 +13,6 @@ const ActionPage = async ({params}: { params: { slug: string }, searchParams: { 
         case "admin":
         case "login":
             renderedComponent = <LoginForm/>
-            break;
-        case "advent-kalender":
-            renderedComponent = <AdventCalendar/>
             break;
         case "advent-kalender-rueckruf":
             renderedComponent = <AdventCalendarRecall/>
